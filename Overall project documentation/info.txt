@@ -1,0 +1,1 @@
+BuzzBoard is a Salesforce-based Social Media Campaign Management System designed to simplify marketing campaign management.
